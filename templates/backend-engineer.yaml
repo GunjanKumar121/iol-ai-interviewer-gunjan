@@ -1,0 +1,26 @@
+name: Senior Backend Engineer Interview
+dimensions:
+  technical_knowledge:
+    description: Understanding of distributed systems, databases, and API design.
+    rubric:
+      1: Poor understanding of basic concepts.
+      3: Good understanding, can design simple systems.
+      5: Expert level, understands trade-offs in complex distributed systems.
+  problem_solving:
+    description: Ability to break down complex problems and find efficient solutions.
+  communication:
+    description: Clarity of explanation and ability to collaborate.
+
+sections:
+  - name: Introduction
+    goal: Set the stage and understand candidate's background.
+    questions:
+      - "Tell me about the most challenging technical project you've worked on recently."
+  - name: System Design
+    goal: Assess architectural thinking.
+    questions:
+      - "How would you design a rate-limiting service for a high-traffic API?"
+  - name: Databases
+    goal: Assess data modeling and performance knowledge.
+    questions:
+      - "Explain the difference between optimistic and pessimistic locking."
